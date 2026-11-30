@@ -245,10 +245,10 @@ index b4122bf..b77b4ee 100644
  	await page
  		.getByRole("button", { name: "Get Started" })
 diff --git a/suites/04b-speed-optimized/support/actions.ts b/suites/04b-speed-optimized/support/actions.ts
-index 13c29a1..0822b64 100644
+index dfce2d3..b67c140 100644
 --- a/suites/04b-speed-optimized/support/actions.ts
 +++ b/suites/04b-speed-optimized/support/actions.ts
-@@ -49,7 +49,7 @@ export async function invite(page: Page, email: string) {
+@@ -55,7 +55,7 @@ export async function invite(page: Page, email: string) {
  	return (await link.getAttribute("href")) as string;
  }
  
@@ -258,7 +258,7 @@ index 13c29a1..0822b64 100644
  	await page
  		.getByRole("button", { name: "Get Started" })
 diff --git a/suites/04b-speed-optimized/tests/billing.spec.ts b/suites/04b-speed-optimized/tests/billing.spec.ts
-index 2fc2723..44d7032 100644
+index 6bed217..12df46a 100644
 --- a/suites/04b-speed-optimized/tests/billing.spec.ts
 +++ b/suites/04b-speed-optimized/tests/billing.spec.ts
 @@ -12,15 +12,15 @@ test("pricing lists both plans", async ({ page }) => {
@@ -280,36 +280,38 @@ index 2fc2723..44d7032 100644
  	await fillCheckout(page, "1234");
  
  	await page.getByRole("button", { name: /Complete Purchase/ }).click();
-@@ -43,22 +43,20 @@ test.describe("upgrading", { tag: "@payments" }, () => {
- 		await expect(page.getByText("Billed monthly")).toBeVisible();
- 	});
+@@ -45,24 +45,24 @@ testWithNewUser.describe("upgrading", { tag: "@payments" }, () => {
+ 	);
  
--	test("upgrading to Plus records exactly one payment", async ({ page }) => {
--		await purchase(page, "Plus");
-+	test("upgrading to Pro records exactly one payment", async ({ page }) => {
-+		await purchase(page, "Pro");
+ 	testWithNewUser(
+-		"upgrading to Plus records exactly one payment",
++		"upgrading to Pro records exactly one payment",
+ 		async ({ page }) => {
+-			await purchase(page, "Plus");
++			await purchase(page, "Pro");
  
--		await expect(page.getByText("Current Plan: Plus")).toBeVisible();
-+		await expect(page.getByText("Current Plan: Pro")).toBeVisible();
- 		const payments = await (await page.request.get("/api/payment")).json();
- 		expect(payments).toHaveLength(1);
--		expect(payments[0]).toMatchObject({ planName: "Plus", amount: 1200 });
-+		expect(payments[0]).toMatchObject({ planName: "Pro", amount: 1500 });
- 	});
+-			await expect(page.getByText("Current Plan: Plus")).toBeVisible();
++			await expect(page.getByText("Current Plan: Pro")).toBeVisible();
+ 			const payments = await (await page.request.get("/api/payment")).json();
+ 			expect(payments).toHaveLength(1);
+-			expect(payments[0]).toMatchObject({ planName: "Plus", amount: 1200 });
++			expect(payments[0]).toMatchObject({ planName: "Pro", amount: 1500 });
+ 		},
+ 	);
  
--	test("switching from Base to Plus records both payments", async ({
--		page,
--	}) => {
-+	test("switching from Base to Pro records both payments", async ({ page }) => {
- 		await purchase(page, "Base");
--		await purchase(page, "Plus");
-+		await purchase(page, "Pro");
+ 	testWithNewUser(
+-		"switching from Base to Plus records both payments",
++		"switching from Base to Pro records both payments",
+ 		async ({ page }) => {
+ 			await purchase(page, "Base");
+-			await purchase(page, "Plus");
++			await purchase(page, "Pro");
  
--		await expect(page.getByText("Current Plan: Plus")).toBeVisible();
-+		await expect(page.getByText("Current Plan: Pro")).toBeVisible();
- 		const payments = await (await page.request.get("/api/payment")).json();
- 		expect(payments).toHaveLength(2);
- 	});
+-			await expect(page.getByText("Current Plan: Plus")).toBeVisible();
++			await expect(page.getByText("Current Plan: Pro")).toBeVisible();
+ 			const payments = await (await page.request.get("/api/payment")).json();
+ 			expect(payments).toHaveLength(2);
+ 		},
 diff --git a/suites/05-flake-lab/tests/billing.spec.ts b/suites/05-flake-lab/tests/billing.spec.ts
 index 43c4305..5496b82 100644
 --- a/suites/05-flake-lab/tests/billing.spec.ts
