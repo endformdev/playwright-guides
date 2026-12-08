@@ -3,9 +3,9 @@ packages:
 
 # Shared versions for the suites in suites/.
 catalog:
-  "@playwright/test": 1.65.0
-  endform: ^0.82.2
-  playwright-intent: ^0.2.0
+  "@playwright/test": 1.65.2
+  endform: ^0.87.0
+  playwright-intent: ^0.3.1
 
 allowBuilds:
   better-sqlite3: true
@@ -19,3 +19,12 @@ onlyBuiltDependencies:
 
 overrides:
   esbuild@<=0.24.2: ^0.25.0
+
+# Our own package, so its releases can be installed as soon as they're out.
+minimumReleaseAgeExclude:
+  - endform
+  - endform-darwin-x86@0.87.0
+  - endform-linux-arm64@0.87.0
+  - endform-linux-x86@0.87.0
+  - endform-win32-arm64@0.87.0
+  - endform-win32-x86@0.87.0
