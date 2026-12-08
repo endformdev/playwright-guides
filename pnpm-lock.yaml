@@ -168,8 +168,8 @@ catalogs:
       specifier: 1.65.2
       version: 1.65.2
     endform:
-      specifier: ^0.86.0
-      version: 0.86.0
+      specifier: ^0.87.0
+      version: 0.87.0
     playwright-intent:
       specifier: ^0.3.1
       version: 0.3.1
@@ -185,8 +185,8 @@ importers:
         specifier: ^0.18.0
         version: 0.18.0
       '@opentelemetry/api':
-        specifier: ~1.10.0
-        version: 1.10.0
+        specifier: ~1.9.1
+        version: 1.9.1
       '@tailwindcss/postcss':
         specifier: 4.3.5
         version: 4.3.5
@@ -201,7 +201,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       '@vercel/otel':
         specifier: ^2.3.0
-        version: 2.3.0(@opentelemetry/api-logs@0.223.0)(@opentelemetry/api@1.10.0)(@opentelemetry/instrumentation@0.223.2(@opentelemetry/api@1.10.0))(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-metrics@2.12.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))
+        version: 2.3.0(@opentelemetry/api-logs@0.223.2)(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.223.2(@opentelemetry/api@1.9.1))(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-metrics@2.12.1(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))
       bcryptjs:
         specifier: ^3.0.3
         version: 3.0.3
@@ -219,7 +219,7 @@ importers:
         version: 0.31.11
       drizzle-orm:
         specifier: ^0.45.4
-        version: 0.45.4(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)
+        version: 0.45.4(@libsql/client@0.18.0)(@opentelemetry/api@1.9.1)
       jose:
         specifier: ^6.3.0
         version: 6.3.0
@@ -228,7 +228,7 @@ importers:
         version: 1.88.0(@types/react@19.3.3)(react@19.3.1)
       next:
         specifier: 16.5.0
-        version: 16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.0(@opentelemetry/api@1.9.1)(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       postcss:
         specifier: ^8.5.34
         version: 8.5.34
@@ -280,7 +280,7 @@ importers:
         version: 1.65.2
       endform:
         specifier: 'catalog:'
-        version: 0.86.0
+        version: 0.87.0
       playwright-intent:
         specifier: 'catalog:'
         version: 0.3.1(@playwright/test@1.65.2)(zod@4.6.7)
@@ -292,7 +292,7 @@ importers:
         version: 1.65.2
       endform:
         specifier: 'catalog:'
-        version: 0.86.0
+        version: 0.87.0
       playwright-intent:
         specifier: 'catalog:'
         version: 0.3.1(@playwright/test@1.65.2)(zod@4.6.7)
@@ -304,7 +304,7 @@ importers:
         version: 1.65.2
       endform:
         specifier: 'catalog:'
-        version: 0.86.0
+        version: 0.87.0
       playwright-intent:
         specifier: 'catalog:'
         version: 0.3.1(@playwright/test@1.65.2)(zod@4.6.7)
@@ -316,7 +316,7 @@ importers:
         version: 1.65.2
       endform:
         specifier: 'catalog:'
-        version: 0.86.0
+        version: 0.87.0
 
   suites/04b-speed-optimized:
     devDependencies:
@@ -325,7 +325,7 @@ importers:
         version: 1.65.2
       endform:
         specifier: 'catalog:'
-        version: 0.86.0
+        version: 0.87.0
 
   suites/05-flake-lab:
     devDependencies:
@@ -334,7 +334,7 @@ importers:
         version: 1.65.2
       endform:
         specifier: 'catalog:'
-        version: 0.86.0
+        version: 0.87.0
 
 packages:
 
@@ -1059,16 +1059,16 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@opentelemetry/api-logs@0.223.0':
-    resolution: {integrity: sha512-Oepm6etVPFCn0VWB1t833iOTgz1eYBDUPxcrOR/XvwzD1+Ag9VzSPSrrKAFNJ/haatj+8CXbG47pZXvdNQKDJw==}
-    engines: {node: '>=8.0.0'}
-
   '@opentelemetry/api-logs@0.223.2':
     resolution: {integrity: sha512-pKr/0bxkzNPhWKTqqSP2KtPVxqmC2oQrWjUjr4EDHrJCCiRkGIN52m2c7ILhCnQkYKmlTQBiESIEeyg0hlmotQ==}
     engines: {node: '>=8.0.0'}
 
   '@opentelemetry/api@1.10.0':
     resolution: {integrity: sha512-lMkyes8iHrG+mk6WH7X70MdCLI2RS0FwNBY1PyQ8UemaijE2m5mv5A0Niy3HtbYTFrgkUEQjFMXmSAk2hQDuPQ==}
+    engines: {node: '>=8.0.0'}
+
+  '@opentelemetry/api@1.9.1':
+    resolution: {integrity: sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==}
     engines: {node: '>=8.0.0'}
 
   '@opentelemetry/core@2.12.0':
@@ -2483,38 +2483,33 @@ packages:
       sqlite3:
         optional: true
 
-  endform-darwin-arm64@0.86.0:
-    resolution: {integrity: sha512-Zzwt1jQ8jmXBv0//UKd773k2hUn5fq3TruLIRgwy9wLVWxzo7KnliY+87aaU+vJLJU3grMTlSqw7Z1SYslzxdg==}
-    cpu: [arm64]
-    os: [darwin]
-
-  endform-darwin-x86@0.86.0:
-    resolution: {integrity: sha512-bCICB5RMEdhTNdMPqUS5NR8oJE4peRaeTiK/nZz7WMctSKe5VzYt8nqlU63oRV+PtJ4E5msTQ4ujdjG59oNraA==}
+  endform-darwin-x86@0.87.0:
+    resolution: {integrity: sha512-jfkkRUV9QVPhPNqvRHGfwjOtn5xF7FXrO0CIKIhKGwfVeBroYzgx3H46O91D1XwS5FuPaCovv93Gz2qugRWTcQ==}
     cpu: [x64]
     os: [darwin]
 
-  endform-linux-arm64@0.86.0:
-    resolution: {integrity: sha512-tKGApIFK7AiMCws4vCBk2hGi/IyiiuqQM6DiDu+dK96qUizr2lIYqJEsaF07APDqzPGC+IJrNEhGwkfGUhwCqA==}
+  endform-linux-arm64@0.87.0:
+    resolution: {integrity: sha512-IeA+FEs/rUaWeorvvaPzAFBCjbxjXLzv/9DI2iUogQ9mFg7j+qqox0/aPxHFJsloreUjL1LQztJSPuV82HFUfQ==}
     cpu: [arm64]
     os: [linux]
 
-  endform-linux-x86@0.86.0:
-    resolution: {integrity: sha512-H+xQJ6/ZtqVzgn2GsFtW40DKCo6Ypmtkd58cbyAD2sbU2yORbOF/DYPDebmldJsRbOOOEE5O6aBrEhnKwFgYtQ==}
+  endform-linux-x86@0.87.0:
+    resolution: {integrity: sha512-rMZfpIGwdGjttVSKzUIYSRAyHZ2oCfr06dd1I5av3zUVi1LCe6L1nWOa9lCpCjxg1uuu3KRc5xaOxQAOoYDSog==}
     cpu: [x64]
     os: [linux]
 
-  endform-win32-arm64@0.86.0:
-    resolution: {integrity: sha512-gXL0ULhCjG7DM4Dw9KUJ45LoKkBVdinD00MEgqPkjt+X3+x5+kut7etSIt/dfwmczHkkZPD2BjXUC9ocBgqyQw==}
+  endform-win32-arm64@0.87.0:
+    resolution: {integrity: sha512-x0lLA6QHAOh8EmAHAyN4mtHtjgnzdq3LM3TFHcWjGZu/bur8ehb4wGBFPcROxz8iAdRvq0PanwC7IR+WZN9Pog==}
     cpu: [arm64]
     os: [win32]
 
-  endform-win32-x86@0.86.0:
-    resolution: {integrity: sha512-0bKnzF+EJufNqp01IItgg1BPqOGonuWUT6SLvPU1lALCEk8i/H1aepSMt6LHEy1X1Ni7YQ6bb6HjjO3JLbnoXw==}
+  endform-win32-x86@0.87.0:
+    resolution: {integrity: sha512-pEM4bai++4h7o740FMjOM4C0vGBzYBN645Ucgx7MYM1WRy6J3gMp8EKQO5OSy2bDkC8EDUgR3CkxkN1VNwHATg==}
     cpu: [x64]
     os: [win32]
 
-  endform@0.86.0:
-    resolution: {integrity: sha512-cz6RqJ/GZoCYDTCtixoRJ9gr7o86P8tbgv3RxZKkJe2SF+Cf2h/lmE3gSlgmjmEqK9OeLBhbFoFUiShMqkHjbw==}
+  endform@0.87.0:
+    resolution: {integrity: sha512-ojFjgzXd8Ap39HiMNsdodcrCRZBNJfNithjYDquLjxgZ7nVt7eFsOP5zfR3ldTmOZDypEpNieFZCEH/nUkYGOQ==}
     hasBin: true
 
   enhanced-resolve@5.27.2:
@@ -3409,74 +3404,72 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.0':
     optional: true
 
-  '@opentelemetry/api-logs@0.223.0':
-    dependencies:
-      '@opentelemetry/api': 1.10.0
-
   '@opentelemetry/api-logs@0.223.2':
     dependencies:
       '@opentelemetry/api': 1.10.0
 
   '@opentelemetry/api@1.10.0': {}
 
-  '@opentelemetry/core@2.12.0(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/api@1.9.1': {}
+
+  '@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/core@2.12.1(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/core@2.12.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/instrumentation@0.223.2(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/instrumentation@0.223.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.223.2
       import-in-the-middle: 3.7.1
       require-in-the-middle: 8.0.1
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
-      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/resources@2.12.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
-      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.10.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.223.2
-      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.10.0)
-      '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.10.0)
+      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/sdk-metrics@2.12.1(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/sdk-metrics@2.12.1(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
-      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.10.0)
-      '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.10.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.9.1)
 
-  '@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
-      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.10.0)
-      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.10.0)
-      '@opentelemetry/sdk-trace': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/sdk-trace@2.12.0(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/sdk-trace@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
-      '@opentelemetry/api': 1.10.0
-      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.10.0)
-      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.45.0
 
   '@opentelemetry/semantic-conventions@1.45.0': {}
@@ -4496,15 +4489,15 @@ snapshots:
 
   '@vercel/oidc@3.2.0': {}
 
-  '@vercel/otel@2.3.0(@opentelemetry/api-logs@0.223.0)(@opentelemetry/api@1.10.0)(@opentelemetry/instrumentation@0.223.2(@opentelemetry/api@1.10.0))(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-metrics@2.12.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))':
+  '@vercel/otel@2.3.0(@opentelemetry/api-logs@0.223.2)(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.223.2(@opentelemetry/api@1.9.1))(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-metrics@2.12.1(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))':
     dependencies:
-      '@opentelemetry/api': 1.10.0
-      '@opentelemetry/api-logs': 0.223.0
-      '@opentelemetry/instrumentation': 0.223.2(@opentelemetry/api@1.10.0)
-      '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.10.0)
-      '@opentelemetry/sdk-logs': 0.223.2(@opentelemetry/api@1.10.0)
-      '@opentelemetry/sdk-metrics': 2.12.1(@opentelemetry/api@1.10.0)
-      '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api-logs': 0.223.2
+      '@opentelemetry/instrumentation': 0.223.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 0.223.2(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 2.12.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
 
   '@workflow/serde@4.1.0': {}
 
@@ -4556,37 +4549,33 @@ snapshots:
       esbuild: 0.25.12
       tsx: 4.23.15
 
-  drizzle-orm@0.45.4(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0):
+  drizzle-orm@0.45.4(@libsql/client@0.18.0)(@opentelemetry/api@1.9.1):
     optionalDependencies:
       '@libsql/client': 0.18.0
-      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/api': 1.9.1
 
-  endform-darwin-arm64@0.86.0:
+  endform-darwin-x86@0.87.0:
     optional: true
 
-  endform-darwin-x86@0.86.0:
+  endform-linux-arm64@0.87.0:
     optional: true
 
-  endform-linux-arm64@0.86.0:
+  endform-linux-x86@0.87.0:
     optional: true
 
-  endform-linux-x86@0.86.0:
+  endform-win32-arm64@0.87.0:
     optional: true
 
-  endform-win32-arm64@0.86.0:
+  endform-win32-x86@0.87.0:
     optional: true
 
-  endform-win32-x86@0.86.0:
-    optional: true
-
-  endform@0.86.0:
+  endform@0.87.0:
     optionalDependencies:
-      endform-darwin-arm64: 0.86.0
-      endform-darwin-x86: 0.86.0
-      endform-linux-arm64: 0.86.0
-      endform-linux-x86: 0.86.0
-      endform-win32-arm64: 0.86.0
-      endform-win32-x86: 0.86.0
+      endform-darwin-x86: 0.87.0
+      endform-linux-arm64: 0.87.0
+      endform-linux-x86: 0.87.0
+      endform-win32-arm64: 0.87.0
+      endform-win32-x86: 0.87.0
 
   enhanced-resolve@5.27.2:
     dependencies:
@@ -4762,7 +4751,7 @@ snapshots:
 
   nanoid@3.3.20: {}
 
-  next@16.5.0(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.0(@opentelemetry/api@1.9.1)(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.0
       '@next/safe-image-optimization': 0.0.5
@@ -4782,7 +4771,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.5.0
       '@next/swc-win32-arm64-msvc': 16.5.0
       '@next/swc-win32-x64-msvc': 16.5.0
-      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/api': 1.9.1
       '@playwright/test': 1.65.2
       sharp: 0.35.6(@types/node@26.6.11)
     transitivePeerDependencies:
